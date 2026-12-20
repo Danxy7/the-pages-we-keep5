@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#21151a">
+  <title>The Pages We Keep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient" id="ambient" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="frame-ornaments" aria-hidden="true">
+    <span class="frame-corner top-left"><i>❦</i><b>✧</b><em>♡</em></span>
+    <span class="frame-corner top-right"><i>❦</i><b>✧</b><em>♡</em></span>
+    <span class="frame-corner bottom-left"><i>❦</i><b>✧</b><em>♡</em></span>
+    <span class="frame-corner bottom-right"><i>❦</i><b>✧</b><em>♡</em></span>
+    <span class="frame-center top">✧ <b>♡</b> ✧</span>
+    <span class="frame-center bottom">✧ <b>❦</b> ✧</span>
+    <span class="frame-side left">❧<small>✧</small></span>
+    <span class="frame-side right">❧<small>✧</small></span>
+    <span class="frame-star s1">✧</span>
+    <span class="frame-star s2">♡</span>
+    <span class="frame-star s3">✦</span>
+    <span class="frame-star s4">✧</span>
+    <span class="frame-star s5">·</span>
+    <span class="frame-star s6">·</span>
+  </div>
+
+  <audio id="music" src="./dhann.mp3" loop preload="auto"></audio>
+  <audio id="pageSound" src="assets/page-turn.mp3" preload="none"></audio>
+
+  <section id="opening" aria-label="Sampul buku kenangan">
+    <div class="opening-wrap" id="openingWrap">
+      <p class="eyebrow">A PRIVATE COLLECTION OF MEMORIES</p>
+
+      <div class="book-scene">
+        <div class="book" id="book">
+          <div class="page-block" aria-hidden="true"></div>
+
+          <div class="spread">
+            <section class="leaf-page left-page" id="leftPage" aria-label="Halaman kiri"></section>
+            <section class="leaf-page right-page" id="rightPage" aria-label="Halaman kanan"></section>
+            <div class="turn-sheet" id="turnSheet" aria-hidden="true">
+              <div class="turn-face front" id="turnFront"></div>
+              <div class="turn-face back" id="turnBack"></div>
+              <div class="turn-curl" id="turnCurl"></div>
+            </div>
+            <div class="gutter"></div>
+          </div>
+
+          <div class="cover" id="cover">
+            <div class="cover-face cover-front">
+              <div class="cover-title">
+                <small>A STORY IN LITTLE MOMENTS</small>
+                <h1>The Pages<br><em>We Keep</em></h1>
+                <div class="cover-mark">✳</div>
+                <span class="cover-sub">a quiet collection of us</span>
+              </div>
+            </div>
+            <div class="cover-face cover-inner">
+              <div class="page-content">
+                <span class="page-index">01 / A NOTE</span>
+                <p class="page-kicker">A LITTLE INTRODUCTION</p>
+                <h2 class="page-title">For the moments<br><em>we keep.</em></h2>
+                <p class="page-copy">Tidak semua hal perlu diberi tanggal agar bisa diingat. Ada yang tinggal dalam sebuah tatapan, percakapan singkat, atau hari biasa yang tanpa sadar menjadi istimewa.</p>
+                <p class="page-copy">Buku ini bukan tentang urutan waktu. Ini tentang potongan-potongan kecil yang ingin kusimpan lebih lama.</p>
+                <span class="page-foot">THE BEGINNING OF OUR PAGES</span>
+                <span class="ornament">❧</span>
+              </div>
+            </div>
+          </div>
+          <div class="spine" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <p class="opening-caption">Some things are too precious to leave only in memory.</p>
+      <button class="open-button" id="openBook" type="button">OPEN THE BOOK <span>↗</span></button>
+    </div>
+  </section>
+
+  <div class="top-tools" id="topTools">
+    <button class="tool-button" id="musicToggle" type="button">♫ MUSIC OFF</button>
+    <button class="tool-button" id="soundToggle" type="button">⌁ PAGE SOUND OFF</button>
+  </div>
+
+  <nav class="navigation" id="navigation" aria-label="Navigasi buku">
+    <button class="nav-button" id="previousButton" type="button" disabled>← PREVIOUS</button>
+    <span class="counter" id="counter">01–02 / 08</span>
+    <button class="nav-button" id="nextButton" type="button">NEXT →</button>
+  </nav>
+  <p class="hint" id="hint">USE THE ARROW KEYS OR BUTTONS TO TURN THE PAGES</p>
+
+  <section id="outro" aria-label="Kumpulan kenangan">
+    <div class="outro-garden" id="outroGarden" aria-hidden="true"></div>
+    <div class="outro-content">
+      <p class="eyebrow">EVERY PAGE LEAVES A TRACE</p>
+      <h2 class="outro-title">And the memories<br><em>stay in bloom.</em></h2>
+      <p class="outro-note">Beberapa hal mungkin telah berlalu, tetapi tidak semuanya harus hilang dari ingatan.</p>
+      <div class="outro-photos">
+        <figure class="outro-photo" style="--rotation:-5deg"><img src="assets/memory-01.jpeg" alt="Kenangan satu"><figcaption>the beginning</figcaption></figure>
+        <figure class="outro-photo" style="--rotation:2deg"><img src="assets/memory-02.jpeg" alt="Kenangan dua"><figcaption>little moments</figcaption></figure>
+        <figure class="outro-photo" style="--rotation:-2deg"><img src="assets/memory-03.jpeg" alt="Kenangan tiga"><figcaption>somewhere in time</figcaption></figure>
+        <figure class="outro-photo" style="--rotation:5deg"><img src="assets/memory-04.jpeg" alt="Kenangan empat"><figcaption>kept close</figcaption></figure>
+      </div>
+      <p class="eyebrow" style="margin-top:24px">THE PAGES WE KEEP · SINCE 2023</p>
+      <button class="restart-button" id="restart" type="button">READ THE STORY AGAIN ↗</button>
+    </div>
+  </section>
+
+  <dialog class="memory-dialog" id="memoryDialog">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Tutup">×</button>
+    <div class="dialog-photo" id="dialogPhoto"></div>
+    <p class="dialog-caption" id="dialogCaption"></p>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
